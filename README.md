@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/gilnapradeep/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/gilnapradeep/Leetcode/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/gilnapradeep/Leetcode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/gilnapradeep/Leetcode/tree/master/0035-search-insert-position) |
 | [0078-subsets](https://github.com/gilnapradeep/Leetcode/tree/master/0078-subsets) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/gilnapradeep/Leetcode/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/gilnapradeep/Leetcode/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/gilnapradeep/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0143-reorder-list](https://github.com/gilnapradeep/Leetcode/tree/master/0143-reorder-list) |
@@ -221,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/gilnapradeep/Leetcode/tree/master/1472-design-browser-history) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/gilnapradeep/Leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
