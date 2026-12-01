@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/gilnapradeep/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/gilnapradeep/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/gilnapradeep/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0819-most-common-word](https://github.com/gilnapradeep/Leetcode/tree/master/0819-most-common-word) |
 | [1657-determine-if-two-strings-are-close](https://github.com/gilnapradeep/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2833-furthest-point-from-origin](https://github.com/gilnapradeep/Leetcode/tree/master/2833-furthest-point-from-origin) |
 ## Array
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/gilnapradeep/Leetcode/tree/master/0229-majority-element-ii) |
 | [0414-third-maximum-number](https://github.com/gilnapradeep/Leetcode/tree/master/0414-third-maximum-number) |
 | [0643-maximum-average-subarray-i](https://github.com/gilnapradeep/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0819-most-common-word](https://github.com/gilnapradeep/Leetcode/tree/master/0819-most-common-word) |
 | [0997-find-the-town-judge](https://github.com/gilnapradeep/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/gilnapradeep/Leetcode/tree/master/1046-last-stone-weight) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/gilnapradeep/Leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/gilnapradeep/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/gilnapradeep/Leetcode/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/gilnapradeep/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
+| [0819-most-common-word](https://github.com/gilnapradeep/Leetcode/tree/master/0819-most-common-word) |
 | [0997-find-the-town-judge](https://github.com/gilnapradeep/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1657-determine-if-two-strings-are-close](https://github.com/gilnapradeep/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2540-minimum-common-value](https://github.com/gilnapradeep/Leetcode/tree/master/2540-minimum-common-value) |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/gilnapradeep/Leetcode/tree/master/0229-majority-element-ii) |
+| [0819-most-common-word](https://github.com/gilnapradeep/Leetcode/tree/master/0819-most-common-word) |
 | [1657-determine-if-two-strings-are-close](https://github.com/gilnapradeep/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2833-furthest-point-from-origin](https://github.com/gilnapradeep/Leetcode/tree/master/2833-furthest-point-from-origin) |
 ## Union-Find
